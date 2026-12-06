@@ -1,4 +1,4 @@
-# Update time: 2026-12-06 03:59:08
+# Update time: 2026-12-06 14:18:04
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -18,10 +18,10 @@
 # 每12小时同步一次、如有误杀、请手动解除
 
 ||report.*.qq.com^
+||entry-verifed-cdn.
 ||imgpfx.arenavision.
 ||player-feedback*.glomex.*^
 ||ad.kisstvshow.*^
-||entry-verifed-cdn.
 analytics-*.aasaam.com
 ||cj1*.online^
 ||tracking.olx.
@@ -205,6 +205,7 @@ Banner468x60
 ||molpmh.xyz|
 ||chat*-ce.chatdealer.jp^
 ||track-*.hungrypanda.co^
+||d*.xinshipu.com^
 ||p*-ad-sign.byteimg.com^
 ||tracking-*.trnox.com^
 ||telemetry.*.pvp.net^
@@ -219,6 +220,7 @@ Banner468x60
 ||acookie.*.gif?
 |167.206.10.148^
 ||aviasales.*-analytics.
+||union*.365inews.com^
 ||pixel*.production-public.tubi.io^
 ||host*.nti.nl^
 ||matt.mercadolibre.
@@ -358,7 +360,6 @@ Banner468x60
 ||adimg*.search.naver.net^
 ||log*.zijieapi.com^
 ||log*.aliyuncs.com^
-||logws*.ati-host.net^
 %2Fevent.gif%3F
 ||df.infra.shopee.
 ||mssdk*.capcutapi.com^
@@ -377,6 +378,7 @@ Banner468x60
 ||ubacollect-*.cloud.dbankcloud.cn^
 ||appanalysis*.banggood.com^
 ||maas-*.phunware.com^
+||tw-726620180914.*.run.app^
 ||tnc-va*.capcutapi.com^
 ||hads*s.com^
 ||aj3*.bid^
@@ -417,14 +419,11 @@ Banner468x60
 728x90.jpg|
 ||ya*.dwstatic.com^
 ||ads*.dfiles.ru^
-||d*.xinshipu.com^
 ||142.91.159.
 ||ads.livetv*.me^
-||advert*.livesportmedia.eu^
 ||rtb-*.anysex.com^
 ||static*.365inews.com^
 ||ysdm*.ys137.com.cn^
-||tw-726620180914.*.run.app^
 rgmechanicsgames.com*VPN.exe
 ||zhizhizhizhi.oss-*.aliyuncs.com^
 ||same*.stockstar.com^
@@ -436,7 +435,6 @@ rgmechanicsgames.com*VPN.exe
 ||cas.*.criteo.com^
 ||sam*.baby-kingdom.com^
 ||s*.skencituer.com^
-||union*.365inews.com^
 ||mt[0-9]*.google.cn^
 ||usage-us-*.myhomescreen.tv^
 ||is-not-certiﬁed.com^
@@ -460,6 +458,7 @@ rgmechanicsgames.com*VPN.exe
 ||api16-access-ttp*.tiktokpangle-b.us^
 ||counter*.stat.ovh^
 ||ifengad.*.ifeng.com^
+||advert*.livesportmedia.eu^
 ||allsportsflix.
 ||v*-ad.video.yximgs.com^
 ||23.109.87.
@@ -574,6 +573,8 @@ rgmechanicsgames.com*VPN.exe
 ||adnetstatic.*^
 ||ad-material.*.com^
 ||0019a^
+！！qq群公告↑
+！↑↑腾讯视频设备管理器!
 @@|mirror.theash.xyz^$important
 @@|ubuntu.mirror.serversaustralia.com.au^$important
 @@|cdn-edge.azureedge.net^$important
@@ -594,7 +595,6 @@ rgmechanicsgames.com*VPN.exe
 @@|fpt.xbox.com^$important
 @@|sqlite.org^$important
 @@|cloud.githubusercontent.com^$important
-@@|mods.bethesda.net^$important
 @@|a-*.1fichier.com^$important
 @@|visualstudio.microsoft.com^$important
 @@|godofwar.playstation.com^$important
@@ -909,7 +909,6 @@ rgmechanicsgames.com*VPN.exe
 @@|wixmp-ed30a86b8c4ca887773594c2.wixmp.com^$important
 @@|ftp.netspace.net.au^$important
 @@|peoplehub.xboxlive.com^$important
-@@|pipe.how^$important
 @@|_http._tcp.mirror.datamossa.io^$important
 @@|msrc.microsoft.com^$important
 @@|video.api.playstation.com^$important
@@ -968,7 +967,6 @@ rgmechanicsgames.com*VPN.exe
 @@|download*.epicgames.com^$important
 @@|notice.xbox.com^$important
 @@|_http._tcp.archive.canonical.com^$important
-@@|geo-mirror.chaotic.cx^$important
 @@|modernb.verizon.odsp.cdn.office.net^$important
 @@|spring14.gosredirector.ea.com^$important
 @@|packages.microsoft.com^$important
@@ -1207,7 +1205,6 @@ rgmechanicsgames.com*VPN.exe
 @@|cdn.search.brave.com^$important
 @@|pw.nexusmods.com^$important
 @@|whatsnew.teamviewer.com^$important
-@@|forums-origin.xbox.com^$important
 @@|pshelpprod.blob.core.windows.net^$important
 @@|scout.docker.com^$important
 @@|gx-target-experiments-frontend-api.gx.nvidia.com^$important
@@ -1397,7 +1394,6 @@ rgmechanicsgames.com*VPN.exe
 @@|policies.live.net^$important
 @@|smartscreen-prod.microsoft.com^$important
 @@|t.ssl.ak.dynamic.tiles.virtualearth.net^$important
-@@|codesector.nyc3.cdn.digitaloceanspaces.com^$important
 @@|nexus-collections-temp.s3.*.backblazeb2.com^$important
 @@|nuget.info^$important
 @@|gfn.pentanet.gg^$important
@@ -1543,7 +1539,6 @@ rgmechanicsgames.com*VPN.exe
 @@|achievements.xboxlive.com^$important
 @@|codecs.fedoraproject.org^$important
 @@|reports.tools.gos.ea.com^$important
-@@|www.moddb.com^$important
 @@|clubhub.xboxlive.com^$important
 @@|pfmsqos.westus2.cloudapp.azure.com^$important
 @@|images.pcgamingwiki.com^$important
@@ -1644,7 +1639,6 @@ rgmechanicsgames.com*VPN.exe
 @@|aoe.ms^$important
 @@|social.bioware.com^$important
 @@|api.opencritic.com^$important
-@@|shared.fastly.steamstatic.com^$important
 @@|video.dl.playstation.net^$important
 @@|www.heidisql.com^$important
 @@|blog.us.playstation.com^$important
@@ -1876,6 +1870,7 @@ rgmechanicsgames.com*VPN.exe
 @@|extensions.gnome.org^$important
 @@|cdn*.epicgames.com^$important
 @@|cdn.accounts.firefox.com^$important
+@@|jp.playstation.com^$important
 @@|boston.maelstrom.gameservices.xboxlive.com^$important
 @@|flatpak.zorinos.com^$important
 @@|anydesk.com^$important
@@ -2092,7 +2087,6 @@ rgmechanicsgames.com*VPN.exe
 @@|api-prod.nvidia.com^$important
 @@|cdn01.bethesda.net^$important
 @@|emea-storm.ubi.com^$important
-@@|us.download.nvidia.com^$important
 @@|cdn-mirror.chaotic.cx^$important
 @@|mirror.wiru.co.za^$important
 @@|nyc.mirrors.clouvider.net^$important
@@ -2642,7 +2636,6 @@ rgmechanicsgames.com*VPN.exe
 @@|registry.fedoraproject.org^$important
 @@|themes.mozilla.org^$important
 @@|halo.part.xbox.com^$important
-@@|unrealengine.com^$important
 @@|dl.teamviewer.com^$important
 @@|albert.apple.com^$important
 @@|appleid.apple.com^$important
@@ -2851,8 +2844,6 @@ rgmechanicsgames.com*VPN.exe
 @@|www.geforce.com^$important
 @@|xblmessaging.xboxlive.com^$important
 @@|prs-gta5-prod.ros.rockstargames.com^$important
-！！qq群公告↑
-！↑↑腾讯视频设备管理器!
 @@||www.data.mistat.*xiaomi.com^
 @@||p**-ppx.byteimg.com^
 @@||klclick*.com^
@@ -2945,7 +2936,6 @@ rgmechanicsgames.com*VPN.exe
 ||p*.bdxiguaimg.com^$important
 @@||ap-*-*.agora.io^
 ||ad-*.alimama.com^
-@@||t*img.yangkeduo.com^
 @@||v*.douyinvod.com^
 @@||upos-*-estg*.bilivideo.com^
 @@||img*.funshion.com^
@@ -3006,7 +2996,6 @@ rgmechanicsgames.com*VPN.exe
 ||an.yandex.
 ||booking.com-id*
 ||gtmdev.jabra.
-||ultimatevideoadblock.
 ||adsfile.
 ||teleriumads-*.netdna-ssl.com^
 ||aueparcelstrack.
@@ -3086,7 +3075,6 @@ rgmechanicsgames.com*VPN.exe
 ||postlat-aut.
 ||foundation-github.
 ||analytics.streamfab.
-||videoadblocker-pro.
 ||postnord-step1.
 ||postnord-tracks.
 ||ns*.fastthinkingdns.com^
@@ -3150,7 +3138,6 @@ cookiePolicyEUPopin*
 ||cnt.tubeon.
 ||videoclik.
 ||faro.civitai.
-||glthub.
 ||poshalim.
 ||acrxnews.
 ||redirectingauspost.
@@ -3246,7 +3233,6 @@ flipdish-cookie-consent*
 ||eclog*-*.cafe24.com^
 |samsungcloudsolution.com^
 ||all-best-prize-202*.com^
-||reschedule-delivery.ups.com.
 |samsungqbe.com^
 ||underclick.
 ||profitablecpm*.com^
